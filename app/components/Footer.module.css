@@ -1,0 +1,36 @@
+.footer {
+  margin-top: var(--section-space);
+  padding-bottom: var(--page-bottom);
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 76px;
+  font-family: var(--font-heading);
+  font-size: var(--text-footer);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--color-heading);
+}
+
+.email {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  transition: color var(--duration-hover) ease;
+}
+
+.email:hover {
+  color: #000;
+}
+
+.email:hover svg {
+  transform: translateY(-1px);
+}
+
+.email svg {
+  transition: transform var(--duration-hover) ease;
+}
