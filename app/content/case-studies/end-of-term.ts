@@ -9,7 +9,7 @@ export const endOfTerm: CaseStudy = {
   subtitle: "Redesigning the AWS Outposts end of term experience from a multi-week support process to a five minute self-service flow",
   companyName: "Amazon",
   years: "2025",
-      hero: {
+  hero: {
     type: "vimeo",
     id: "1180590486",
     title: "End of term",
