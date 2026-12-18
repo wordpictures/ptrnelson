@@ -53,23 +53,26 @@
 .arrow {
   position: absolute;
   top: 50%;
+  z-index: 1;
   display: grid;
   place-items: center;
-  width: 28px;
-  height: 28px;
-  margin-top: -14px;
+  width: 44px;
+  height: 44px;
+  margin-top: -22px;
   padding: 0;
   border: 0;
-  background: var(--color-arrow-bg);
+  border-radius: 50%;
+  background: rgba(28, 28, 28, 0.75);
   color: #fff;
   cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
   transition:
     opacity var(--duration-hover) ease,
     background-color var(--duration-hover) ease;
 }
 
 .arrow:hover {
-  background: var(--color-arrow-bg-hover);
+  background: #1c1c1c;
 }
 
 .arrow:disabled {
@@ -78,11 +81,11 @@
 }
 
 .prev {
-  left: 0;
+  left: 12px;
 }
 
 .next {
-  right: 0;
+  right: 12px;
 }
 
 @media (max-width: 1199px) {

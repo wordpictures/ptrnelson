@@ -21,6 +21,7 @@ export function Carousel({ label, slides, variant }: Props) {
   const trackRef = useRef<HTMLUListElement>(null);
   const [atStart, setAtStart] = useState(true);
   const [atEnd, setAtEnd] = useState(false);
+  const snapTimer = useRef<number | undefined>(undefined);
 
   const update = useCallback(() => {
     const t = trackRef.current;
@@ -52,9 +53,31 @@ export function Carousel({ label, slides, variant }: Props) {
     const t = trackRef.current;
     if (!t) return;
     const visible = Array.from(t.children).filter((c) => (c as HTMLElement).offsetParent !== null) as HTMLElement[];
-    const distance = visible.length > 1 ? visible[1].offsetLeft - visible[0].offsetLeft : t.clientWidth;
+    if (visible.length === 0) return;
+    const origin = visible[0].offsetLeft;
+    // Find the slide currently snapped to the start, then target its neighbour.
+    let current = 0;
+    visible.forEach((el, i) => {
+      if (Math.abs(el.offsetLeft - origin - t.scrollLeft) < Math.abs(visible[current].offsetLeft - origin - t.scrollLeft)) current = i;
+    });
+    const target = visible[Math.max(0, Math.min(visible.length - 1, current + dir))];
+    const left = Math.min(target.offsetLeft - origin, t.scrollWidth - t.clientWidth);
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    t.scrollBy({ left: dir * distance, behavior: reduced ? "auto" : "smooth" });
+    // Safari can cancel a smooth programmatic scroll on a mandatory snap
+    // container, so snapping is paused until the scroll settles.
+    t.style.scrollSnapType = "none";
+    t.scrollTo({ left, behavior: reduced ? "auto" : "smooth" });
+    window.clearTimeout(snapTimer.current);
+    const restore = () => {
+      t.style.scrollSnapType = "";
+      update();
+    };
+    if ("onscrollend" in t && !reduced) {
+      t.addEventListener("scrollend", restore, { once: true });
+      snapTimer.current = window.setTimeout(restore, 1000);
+    } else {
+      snapTimer.current = window.setTimeout(restore, reduced ? 0 : 600);
+    }
   };
 
   const onKeyDown = (e: KeyboardEvent) => {
