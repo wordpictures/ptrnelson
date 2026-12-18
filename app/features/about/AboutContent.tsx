@@ -30,7 +30,6 @@ export function AboutContent() {
         </div>
       </section>
 
-      {/* Order matches Framer: the tablet variant lists Education before Skills. */}
       <div className={styles.sections}>
         <section className={styles.work} aria-labelledby="work-title" data-reveal="">
           <Divider />

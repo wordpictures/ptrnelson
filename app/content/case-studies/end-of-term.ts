@@ -9,8 +9,8 @@ export const endOfTerm: CaseStudy = {
   subtitle: "Redesigning the AWS Outposts end of term experience from a multi-week support process to a five minute self-service flow",
   companyName: "Amazon",
   years: "2025",
-  // The source's hero is a Vimeo player with no video set (an empty dark box on the live site).
-  hero: { type: "placeholder", label: "End of term hero video (no video is set in the source; upload or add a Vimeo ID)" },
+  // The source's hero is a Vimeo player with no video set; this uses the og:image photo instead.
+  hero: { type: "image", media: "case-studies/end-of-term/outpost-presentation-1" },
   tldr: {
     product: "AWS Outposts: 1U/2U servers and 42U racks that extend AWS infrastructure and APIs to organizations running low-latency, data-sensitive workloads on premises.",
     role: "Customer Experience Lead",

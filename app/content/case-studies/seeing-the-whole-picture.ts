@@ -153,10 +153,6 @@ export const seeingTheWholePicture: CaseStudy = {
             {
               media: "case-studies/seeing-the-whole-picture/home-install-4",
             },
-            {
-              media: "case-studies/seeing-the-whole-picture/console-brainstorm-5",
-              only: "mobile",
-            },
           ],
           label: "Looking beneath the surface",
         },

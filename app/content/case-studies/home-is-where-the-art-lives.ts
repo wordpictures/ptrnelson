@@ -152,11 +152,6 @@ export const homeIsWhereTheArtLives: CaseStudy = {
             },
             {
               media: "case-studies/home-is-where-the-art-lives/sprint-4",
-              only: "not-mobile",
-            },
-            {
-              media: "case-studies/home-is-where-the-art-lives/design-system",
-              only: "mobile",
             },
           ],
           label: "Turning signal into product",
