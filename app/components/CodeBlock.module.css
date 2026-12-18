@@ -10,25 +10,25 @@
   font-family: var(--font-mono);
   font-size: 14px;
   line-height: 21px;
-  color: #666666;
+  color: #eeeeee;
   tab-size: 2;
 }
 
 .plain {
-  color: #666666;
+  color: #eeeeee;
 }
 .property {
-  color: #33cccc;
+  color: #77dddd;
 }
 .punct {
-  color: #bbbbbb;
+  color: #999999;
 }
 .string {
-  color: #8855ff;
+  color: #bb88ff;
 }
 .number {
   color: #ff8866;
 }
 .comment {
-  color: #999999;
+  color: #666666;
 }
