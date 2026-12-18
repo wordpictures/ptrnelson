@@ -1,6 +1,7 @@
 import { ResponsiveImage } from "~/components/ResponsiveImage";
 import { RichText, SmartLink } from "~/components/RichText";
 import { Divider } from "~/components/Divider";
+import { WaveGradient } from "~/components/WaveGradient";
 import { about } from "~/content/about";
 import styles from "./About.module.css";
 
@@ -13,12 +14,9 @@ export function AboutContent() {
         </h1>
         <div className={styles.imageRow}>
           <ResponsiveImage media={about.portrait} sizes="200px" priority className={styles.portrait} />
-          <ResponsiveImage
-            media={about.art}
-            sizes="(max-width: 1199px) 70vw, 912px"
-            alt=""
-            priority
+          <WaveGradient
             className={styles.art}
+            fallback={<ResponsiveImage media={about.art} sizes="(max-width: 1199px) 70vw, 912px" alt="" priority />}
           />
         </div>
         <div className={styles.intro}>

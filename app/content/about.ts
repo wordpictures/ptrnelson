@@ -3,7 +3,7 @@ import type { MediaKey, RichText } from "./types";
 export const about = {
   title: "About",
   portrait: "about/portrait" as MediaKey,
-  /** Still frame of the Framer shader that sits beside the portrait (hidden on mobile). */
+  /** Still frame of the wave gradient: shown until WebGL starts, and if it can't (hidden on mobile). */
   art: "about/shader-still" as MediaKey,
   intro: [
     "I am currently a Senior UX Designer at Amazon Web Services, where I help define emerging design patterns for complex cloud products.",
