@@ -1,0 +1,75 @@
+.marquee {
+  --logo-height: 44px;
+  --logo-gap: 160px;
+  overflow: hidden;
+  opacity: 0.76; /* the source renders the logo rows at 76% opacity */
+}
+
+.track {
+  display: flex;
+  width: max-content;
+  animation: marquee var(--marquee-duration) linear infinite;
+}
+
+.marquee[data-direction="right"] .track {
+  animation-direction: reverse;
+}
+
+/* `.track > .copy` outranks the global `ul[role="list"]` padding reset. */
+.track > .copy {
+  display: flex;
+  align-items: center;
+  gap: var(--logo-gap);
+  padding-right: var(--logo-gap);
+}
+
+.item {
+  flex: none;
+}
+
+.logo {
+  height: var(--logo-height);
+  width: auto;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 1199px) {
+  .marquee {
+    --logo-height: 40px;
+    --logo-gap: 100px;
+  }
+}
+
+@media (max-width: 809px) {
+  .marquee {
+    --logo-height: 24px;
+    --logo-gap: 48px;
+  }
+}
+
+/* Reduced motion: a static, centered, wrapping row of logos. */
+@media (prefers-reduced-motion: reduce) {
+  .track {
+    width: auto;
+    animation: none;
+  }
+  .track > .copy {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 16px;
+    column-gap: calc(var(--logo-gap) / 2);
+    padding-right: 0;
+    width: 100%;
+  }
+  .clone {
+    display: none;
+  }
+}

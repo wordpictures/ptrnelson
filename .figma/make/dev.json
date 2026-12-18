@@ -1,0 +1,6 @@
+{
+  // Reinstall when dependency metadata changes.
+  "installOn": ["package.json", "package-lock.json"],
+  // Route/config changes need a dev-server restart.
+  "restartOn": ["react-router.config.ts", "vite.config.ts", "app/routes.ts", "app/content/case-studies/paths.ts"]
+}

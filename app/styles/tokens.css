@@ -1,0 +1,88 @@
+/*
+ * Design tokens. Values come from the live Framer site at three tiers:
+ *   desktop  >= 1200px   (Framer's widest variant)
+ *   tablet   810–1199px  (Framer's ~1000px variant)
+ *   mobile   < 810px     (Framer's narrowest variant)
+ * Media queries elsewhere use the same literals:
+ *   @media (max-width: 1199px)  -> tablet and below
+ *   @media (max-width: 809px)   -> mobile
+ */
+:root {
+  /* Color */
+  --color-bg: #fcfcfc;
+  --color-heading: #1c1c1c;
+  --color-body: #363636;
+  --color-secondary: #616161;
+  --color-muted: #bdbdbd;
+  --color-card: #f5f5f5;
+  --color-button: #eeeeee;
+  --color-button-hover: #e0e0e0;
+  --color-divider: #eeeeee;
+  --color-surface: #ffffff;
+  --color-code-bg: #fafafa;
+  --color-inverse: #fcfcfc;
+  --color-arrow-bg: rgb(0 0 0 / 0.2);
+  --color-arrow-bg-hover: rgb(0 0 0 / 0.4);
+
+  /* Fonts */
+  --font-heading: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Lora", Georgia, "Times New Roman", serif;
+  --font-logo: "Major Mono Display", ui-monospace, monospace;
+  --font-tag: "Lexend", var(--font-heading);
+  --font-mono: "Fragment Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Type scale (desktop values; overridden below) */
+  --text-h1: 60px;
+  --leading-h1: 72px;
+  --text-h2: 32px;
+  --leading-h2: 38.4px;
+  --text-intro: 20px;
+  --leading-intro: 36px;
+  --text-nav: 14px;
+  --text-footer: 16px;
+
+  /* Layout */
+  --content-max: 1120px;
+  --content-width: min(var(--content-max), 80%);
+  --page-top: 80px;
+  --page-bottom: 33px;
+  --nav-to-hero: 144px;
+  --section-space: 88px; /* each side of a divider */
+  --heading-gap: 32px;
+  --divider-height: 4px;
+
+  /* Radius */
+  --radius-media: 20px;
+  --radius-card: 20px;
+  --radius-inline: 8px;
+  --radius-pill: 9999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-hover: 150ms;
+  --reveal-distance: 16px;
+  --reveal-duration: 600ms;
+}
+
+@media (max-width: 1199px) {
+  :root {
+    --page-top: 64px;
+    --nav-to-hero: 120px;
+    --section-space: 72px;
+  }
+}
+
+@media (max-width: 809px) {
+  :root {
+    --text-h1: 40px;
+    --leading-h1: 44px;
+    --text-h2: 24px;
+    --leading-h2: 33.6px;
+    --text-intro: 18px;
+    --leading-intro: 28.8px;
+    --page-top: 32px;
+    --nav-to-hero: 112px;
+    --section-space: 64px;
+    --radius-card: 16px;
+  }
+}

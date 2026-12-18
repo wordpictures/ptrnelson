@@ -1,0 +1,30 @@
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 28px;
+  color: var(--color-heading);
+  text-decoration: none;
+  transition: color var(--duration-hover) ease;
+}
+
+.back svg {
+  transition: transform var(--duration-hover) ease;
+}
+
+.back:hover {
+  color: #000;
+}
+
+.back:hover svg {
+  transform: translateX(-2px);
+}
+
+@media (max-width: 809px) {
+  .back {
+    font-size: 16px;
+  }
+}

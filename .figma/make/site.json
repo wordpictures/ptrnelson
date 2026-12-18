@@ -1,0 +1,10 @@
+{
+  "description": "Explore Peter Nelson’s portfolio, featuring his background, client work, case studies, and creative explorations in product design.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

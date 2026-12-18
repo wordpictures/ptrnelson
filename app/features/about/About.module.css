@@ -1,0 +1,180 @@
+.hero {
+  margin-top: var(--nav-to-hero);
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: var(--text-h1);
+  font-weight: 800;
+  line-height: var(--leading-h1);
+  color: var(--color-heading);
+}
+
+.imageRow {
+  display: flex;
+  gap: 8px;
+  margin-top: 32px;
+}
+
+.portrait {
+  flex: none;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: var(--color-heading);
+  object-fit: cover;
+}
+
+/* Stand-in for the source's animated Framer shader (a captured still frame). */
+.art {
+  flex: 1;
+  min-width: 0;
+  height: 200px;
+  border-radius: var(--radius-media);
+  object-fit: cover;
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 32px;
+  font-size: var(--text-intro);
+  font-weight: 600;
+  line-height: var(--leading-intro);
+}
+
+.inlineLink,
+.courseLink {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+  transition: color var(--duration-hover) ease;
+}
+
+.inlineLink:hover,
+.courseLink:hover {
+  color: var(--color-heading);
+  text-decoration-thickness: 2px;
+}
+
+.sections {
+  display: flex;
+  flex-direction: column;
+}
+
+.heading {
+  margin-bottom: 32px;
+  font-family: var(--font-heading);
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 38.4px;
+  color: var(--color-heading);
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin: 0;
+}
+
+/* Label left, value right-aligned, in a 560px row (Work, Education); Craft rows span 880px. */
+.timelineRow,
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  column-gap: 24px;
+  max-width: 560px;
+  font-family: var(--font-heading);
+  font-size: 20px;
+  line-height: 28px;
+}
+
+.craftList .row {
+  max-width: 880px;
+}
+
+.row .value {
+  line-height: 28px;
+  text-align: right;
+}
+
+.years {
+  font-weight: 600;
+}
+
+.roleText {
+  margin: 0;
+  font-weight: 500;
+  text-align: right;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 20px;
+}
+
+.label {
+  font-weight: 600;
+  line-height: 28px;
+}
+
+.value {
+  max-width: 560px;
+  margin: 0;
+  font-weight: 500;
+  line-height: 36px;
+}
+
+@media (max-width: 1199px) {
+  .imageRow {
+    margin-top: 48px;
+  }
+  .portrait {
+    width: 120px;
+    height: 120px;
+  }
+  .art {
+    height: 120px;
+  }
+  .intro {
+    margin-top: 48px;
+  }
+}
+
+@media (max-width: 809px) {
+  .imageRow {
+    margin-top: 32px;
+  }
+  .portrait {
+    width: 100px;
+    height: 100px;
+  }
+  .art {
+    display: none;
+  }
+  .intro {
+    margin-top: 32px;
+  }
+  .list {
+    font-size: 16px;
+  }
+  .timelineRow,
+  .row {
+    column-gap: 8px;
+    font-size: 16px;
+  }
+  .timeline,
+  .list {
+    gap: 24px;
+  }
+  .value {
+    line-height: 28px;
+  }
+}

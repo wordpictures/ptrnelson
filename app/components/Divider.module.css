@@ -1,0 +1,11 @@
+.divider {
+  height: var(--divider-height);
+  margin: var(--section-space) 0;
+  border: 0;
+  border-radius: 30px;
+  background: var(--color-divider);
+}
+
+.flush {
+  margin: 0;
+}

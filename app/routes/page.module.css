@@ -1,0 +1,14 @@
+.page {
+  padding-top: var(--page-top);
+}
+
+/* Case studies start a little higher: the Back link sits at 64px on desktop. */
+.caseStudyPage {
+  padding-top: 64px;
+}
+
+@media (max-width: 809px) {
+  .caseStudyPage {
+    padding-top: 32px;
+  }
+}

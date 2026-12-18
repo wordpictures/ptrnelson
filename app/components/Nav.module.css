@@ -1,0 +1,69 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.logo {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  background: var(--color-heading);
+  color: var(--color-inverse);
+  font-family: var(--font-logo);
+  font-size: 36px;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background-color var(--duration-hover) ease;
+}
+
+.logo:hover {
+  background: #000;
+}
+
+.links {
+  display: flex;
+  gap: 40px;
+}
+
+.link {
+  position: relative;
+  display: block;
+  font-family: var(--font-heading);
+  font-size: var(--text-nav);
+  font-weight: 600;
+  line-height: 1.2;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--color-body);
+  transition: color var(--duration-hover) ease;
+}
+
+.link:hover {
+  color: var(--color-heading);
+}
+
+/* Active page: small gray dot to the left of the label. */
+.link[aria-current="page"]::before {
+  content: "";
+  position: absolute;
+  left: -8px;
+  top: 50%;
+  width: 3px;
+  height: 3px;
+  margin-top: -1.5px;
+  border-radius: 50%;
+  background: var(--color-muted);
+}
+
+@media (max-width: 809px) {
+  .logo {
+    width: 54px;
+    height: 54px;
+    font-size: 24px;
+  }
+  .links {
+    gap: 20px;
+  }
+}

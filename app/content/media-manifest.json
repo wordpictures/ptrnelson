@@ -1,0 +1,1147 @@
+{
+  "home/clients/google": {
+    "kind": "logo",
+    "src": "/media/home/clients/google",
+    "width": 416,
+    "height": 140,
+    "widths": [
+      261
+    ],
+    "alt": "Google"
+  },
+  "home/clients/hbo": {
+    "kind": "logo",
+    "src": "/media/home/clients/hbo",
+    "width": 338,
+    "height": 140,
+    "widths": [
+      212
+    ],
+    "alt": "HBO"
+  },
+  "home/clients/meta": {
+    "kind": "logo",
+    "src": "/media/home/clients/meta",
+    "width": 500,
+    "height": 160,
+    "widths": [
+      275
+    ],
+    "alt": "Meta"
+  },
+  "home/clients/amazon": {
+    "kind": "logo",
+    "src": "/media/home/clients/amazon",
+    "width": 398,
+    "height": 140,
+    "widths": [
+      250
+    ],
+    "alt": "Amazon"
+  },
+  "home/clients/att": {
+    "kind": "logo",
+    "src": "/media/home/clients/att",
+    "width": 141,
+    "height": 145,
+    "widths": [
+      86
+    ],
+    "alt": "AT&T"
+  },
+  "home/clients/deloitte": {
+    "kind": "logo",
+    "src": "/media/home/clients/deloitte",
+    "width": 708,
+    "height": 140,
+    "widths": [
+      445
+    ],
+    "alt": "Deloitte"
+  },
+  "home/clients/microsoft": {
+    "kind": "logo",
+    "src": "/media/home/clients/microsoft",
+    "width": 657,
+    "height": 140,
+    "widths": [
+      413
+    ],
+    "alt": "Microsoft"
+  },
+  "home/clients/netflix": {
+    "kind": "logo",
+    "src": "/media/home/clients/netflix",
+    "width": 483,
+    "height": 140,
+    "widths": [
+      304
+    ],
+    "alt": "Netflix"
+  },
+  "home/clients/nike": {
+    "kind": "logo",
+    "src": "/media/home/clients/nike",
+    "width": 383,
+    "height": 140,
+    "widths": [
+      241
+    ],
+    "alt": "Nike"
+  },
+  "home/clients/tiktok": {
+    "kind": "logo",
+    "src": "/media/home/clients/tiktok",
+    "width": 319,
+    "height": 75,
+    "widths": [
+      319
+    ],
+    "alt": "TikTok"
+  },
+  "home/clients/disney": {
+    "kind": "logo",
+    "src": "/media/home/clients/disney",
+    "width": 253,
+    "height": 140,
+    "widths": [
+      159
+    ],
+    "alt": "Disney"
+  },
+  "home/clients/nintendo": {
+    "kind": "logo",
+    "src": "/media/home/clients/nintendo",
+    "width": 568,
+    "height": 140,
+    "widths": [
+      357
+    ],
+    "alt": "Nintendo"
+  },
+  "home/clients/paramount": {
+    "kind": "logo",
+    "src": "/media/home/clients/paramount",
+    "width": 190,
+    "height": 140,
+    "widths": [
+      119
+    ],
+    "alt": "Paramount"
+  },
+  "home/testimonials/akshata-ketkar": {
+    "kind": "avatar",
+    "src": "/media/home/testimonials/akshata-ketkar",
+    "width": 400,
+    "height": 400,
+    "widths": [
+      128
+    ],
+    "alt": "Akshata Ketkar"
+  },
+  "home/testimonials/matthew-epler": {
+    "kind": "avatar",
+    "src": "/media/home/testimonials/matthew-epler",
+    "width": 400,
+    "height": 400,
+    "widths": [
+      128
+    ],
+    "alt": "Matthew Epler"
+  },
+  "home/testimonials/tyler-fleckenstein": {
+    "kind": "avatar",
+    "src": "/media/home/testimonials/tyler-fleckenstein",
+    "width": 400,
+    "height": 400,
+    "widths": [
+      128
+    ],
+    "alt": "Tyler Fleckenstein"
+  },
+  "home/testimonials/jonathan-nelson": {
+    "kind": "avatar",
+    "src": "/media/home/testimonials/jonathan-nelson",
+    "width": 400,
+    "height": 400,
+    "widths": [
+      128
+    ],
+    "alt": "Jonathan Nelson"
+  },
+  "home/testimonials/teysia-parks": {
+    "kind": "avatar",
+    "src": "/media/home/testimonials/teysia-parks",
+    "width": 400,
+    "height": 400,
+    "widths": [
+      128
+    ],
+    "alt": "Teysia Parks"
+  },
+  "home/testimonials/parag-nandi": {
+    "kind": "avatar",
+    "src": "/media/home/testimonials/parag-nandi",
+    "width": 400,
+    "height": 400,
+    "widths": [
+      128
+    ],
+    "alt": "Parag Nandi"
+  },
+  "home/experience/amazon": {
+    "kind": "video",
+    "src": "/media/home/experience/amazon.mp4",
+    "bytes": 2986945
+  },
+  "home/experience/threshold": {
+    "kind": "video",
+    "src": "/media/home/experience/threshold.mp4",
+    "bytes": 7668323
+  },
+  "home/explorations/lore-sketchpad": {
+    "kind": "image",
+    "src": "/media/home/explorations/lore-sketchpad",
+    "width": 2332,
+    "height": 1850,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Hand-drawn wireframe sketches for Lore on a grid notepad"
+  },
+  "about/portrait": {
+    "kind": "portrait",
+    "src": "/media/about/portrait",
+    "width": 1420,
+    "height": 1420,
+    "widths": [
+      200,
+      400
+    ],
+    "alt": "Peter Nelson"
+  },
+  "about/shader-still": {
+    "kind": "image",
+    "src": "/media/about/shader-still",
+    "width": 1824,
+    "height": 400,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": ""
+  },
+  "case-studies/seeing-the-whole-picture/overview": {
+    "kind": "image",
+    "src": "/media/case-studies/seeing-the-whole-picture/overview",
+    "width": 2714,
+    "height": 1512,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "AWS Outposts overview"
+  },
+  "case-studies/seeing-the-whole-picture/problem-illustration": {
+    "kind": "illustration",
+    "src": "/media/case-studies/seeing-the-whole-picture/problem-illustration",
+    "width": 1000,
+    "height": 1000,
+    "widths": [
+      520,
+      1000
+    ],
+    "alt": ""
+  },
+  "case-studies/seeing-the-whole-picture/journey-1": {
+    "kind": "image",
+    "src": "/media/case-studies/seeing-the-whole-picture/journey-1",
+    "width": 4446,
+    "height": 2538,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Outposts user journey map, part 1"
+  },
+  "case-studies/seeing-the-whole-picture/journey-2": {
+    "kind": "image",
+    "src": "/media/case-studies/seeing-the-whole-picture/journey-2",
+    "width": 4138,
+    "height": 2330,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Outposts user journey map, part 2"
+  },
+  "case-studies/seeing-the-whole-picture/journey-3": {
+    "kind": "image",
+    "src": "/media/case-studies/seeing-the-whole-picture/journey-3",
+    "width": 4348,
+    "height": 2436,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Outposts user journey map, part 3"
+  },
+  "case-studies/seeing-the-whole-picture/journey-4": {
+    "kind": "image",
+    "src": "/media/case-studies/seeing-the-whole-picture/journey-4",
+    "width": 3250,
+    "height": 1834,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Outposts user journey map, part 4"
+  },
+  "case-studies/seeing-the-whole-picture/console-brainstorm-1": {
+    "kind": "image",
+    "src": "/media/case-studies/seeing-the-whole-picture/console-brainstorm-1",
+    "width": 4140,
+    "height": 2332,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Console audit and brainstorm, 1 of 5"
+  },
+  "case-studies/seeing-the-whole-picture/console-brainstorm-2": {
+    "kind": "image",
+    "src": "/media/case-studies/seeing-the-whole-picture/console-brainstorm-2",
+    "width": 3682,
+    "height": 2072,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Console audit and brainstorm, 2 of 5"
+  },
+  "case-studies/seeing-the-whole-picture/console-brainstorm-3": {
+    "kind": "image",
+    "src": "/media/case-studies/seeing-the-whole-picture/console-brainstorm-3",
+    "width": 3256,
+    "height": 1892,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Console audit and brainstorm, 3 of 5"
+  },
+  "case-studies/seeing-the-whole-picture/console-brainstorm-4": {
+    "kind": "image",
+    "src": "/media/case-studies/seeing-the-whole-picture/console-brainstorm-4",
+    "width": 4376,
+    "height": 2456,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Console audit and brainstorm, 4 of 5"
+  },
+  "case-studies/seeing-the-whole-picture/console-brainstorm-5": {
+    "kind": "image",
+    "src": "/media/case-studies/seeing-the-whole-picture/console-brainstorm-5",
+    "width": 3470,
+    "height": 1956,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Console audit and brainstorm, 5 of 5"
+  },
+  "case-studies/seeing-the-whole-picture/home-install-1": {
+    "kind": "image",
+    "src": "/media/case-studies/seeing-the-whole-picture/home-install-1",
+    "width": 4216,
+    "height": 2376,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Outpost home installation, 1 of 4"
+  },
+  "case-studies/seeing-the-whole-picture/home-install-2": {
+    "kind": "image",
+    "src": "/media/case-studies/seeing-the-whole-picture/home-install-2",
+    "width": 4330,
+    "height": 2462,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Outpost home installation, 2 of 4"
+  },
+  "case-studies/seeing-the-whole-picture/home-install-3": {
+    "kind": "image",
+    "src": "/media/case-studies/seeing-the-whole-picture/home-install-3",
+    "width": 4696,
+    "height": 2654,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Outpost home installation, 3 of 4"
+  },
+  "case-studies/seeing-the-whole-picture/home-install-4": {
+    "kind": "image",
+    "src": "/media/case-studies/seeing-the-whole-picture/home-install-4",
+    "width": 3950,
+    "height": 2218,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Outpost home installation, 4 of 4"
+  },
+  "case-studies/seeing-the-whole-picture/solution-illustration": {
+    "kind": "illustration",
+    "src": "/media/case-studies/seeing-the-whole-picture/solution-illustration",
+    "width": 1000,
+    "height": 1000,
+    "widths": [
+      520,
+      1000
+    ],
+    "alt": ""
+  },
+  "case-studies/seeing-the-whole-picture/impact": {
+    "kind": "image",
+    "src": "/media/case-studies/seeing-the-whole-picture/impact",
+    "width": 4788,
+    "height": 2364,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Outposts CX research outcomes"
+  },
+  "case-studies/seeing-the-whole-picture/reflection-illustration": {
+    "kind": "illustration",
+    "src": "/media/case-studies/seeing-the-whole-picture/reflection-illustration",
+    "width": 1000,
+    "height": 1000,
+    "widths": [
+      520,
+      1000
+    ],
+    "alt": ""
+  },
+  "case-studies/end-of-term/outpost-presentation-1": {
+    "kind": "image",
+    "src": "/media/case-studies/end-of-term/outpost-presentation-1",
+    "width": 2514,
+    "height": 1458,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "AWS Outposts presentation, 1 of 3"
+  },
+  "case-studies/end-of-term/outpost-presentation-2": {
+    "kind": "image",
+    "src": "/media/case-studies/end-of-term/outpost-presentation-2",
+    "width": 2516,
+    "height": 1380,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "AWS Outposts presentation, 2 of 3"
+  },
+  "case-studies/end-of-term/outpost-presentation-3": {
+    "kind": "image",
+    "src": "/media/case-studies/end-of-term/outpost-presentation-3",
+    "width": 2478,
+    "height": 1464,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "AWS Outposts presentation, 3 of 3"
+  },
+  "case-studies/end-of-term/outpost-1u": {
+    "kind": "image",
+    "src": "/media/case-studies/end-of-term/outpost-1u",
+    "width": 899,
+    "height": 441,
+    "widths": [
+      640,
+      899
+    ],
+    "alt": "AWS Outposts 1U server"
+  },
+  "case-studies/end-of-term/outpost-racks": {
+    "kind": "image",
+    "src": "/media/case-studies/end-of-term/outpost-racks",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      1120,
+      1200
+    ],
+    "alt": "AWS Outposts racks"
+  },
+  "case-studies/end-of-term/problem-illustration": {
+    "kind": "illustration",
+    "src": "/media/case-studies/end-of-term/problem-illustration",
+    "width": 1024,
+    "height": 1024,
+    "widths": [
+      520,
+      1024
+    ],
+    "alt": ""
+  },
+  "case-studies/end-of-term/discovery-template": {
+    "kind": "image",
+    "src": "/media/case-studies/end-of-term/discovery-template",
+    "width": 4730,
+    "height": 2716,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Figma project template organized into eight stages"
+  },
+  "case-studies/end-of-term/research-1": {
+    "kind": "image",
+    "src": "/media/case-studies/end-of-term/research-1",
+    "width": 2882,
+    "height": 1448,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "End-of-term research, 1 of 5"
+  },
+  "case-studies/end-of-term/research-2": {
+    "kind": "image",
+    "src": "/media/case-studies/end-of-term/research-2",
+    "width": 3018,
+    "height": 1718,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "End-of-term research, 2 of 5"
+  },
+  "case-studies/end-of-term/research-3": {
+    "kind": "image",
+    "src": "/media/case-studies/end-of-term/research-3",
+    "width": 3014,
+    "height": 1718,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "End-of-term research, 3 of 5"
+  },
+  "case-studies/end-of-term/research-4": {
+    "kind": "image",
+    "src": "/media/case-studies/end-of-term/research-4",
+    "width": 3014,
+    "height": 1712,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "End-of-term research, 4 of 5"
+  },
+  "case-studies/end-of-term/research-5": {
+    "kind": "image",
+    "src": "/media/case-studies/end-of-term/research-5",
+    "width": 2468,
+    "height": 1404,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "End-of-term research, 5 of 5"
+  },
+  "case-studies/end-of-term/solutions-1": {
+    "kind": "image",
+    "src": "/media/case-studies/end-of-term/solutions-1",
+    "width": 3444,
+    "height": 1956,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "End-of-term solution exploration, 1 of 5"
+  },
+  "case-studies/end-of-term/solutions-2": {
+    "kind": "image",
+    "src": "/media/case-studies/end-of-term/solutions-2",
+    "width": 3112,
+    "height": 1762,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "End-of-term solution exploration, 2 of 5"
+  },
+  "case-studies/end-of-term/solutions-3": {
+    "kind": "image",
+    "src": "/media/case-studies/end-of-term/solutions-3",
+    "width": 2552,
+    "height": 1446,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "End-of-term solution exploration, 3 of 5"
+  },
+  "case-studies/end-of-term/solutions-4": {
+    "kind": "image",
+    "src": "/media/case-studies/end-of-term/solutions-4",
+    "width": 3550,
+    "height": 2034,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "End-of-term solution exploration, 4 of 5"
+  },
+  "case-studies/end-of-term/solutions-5": {
+    "kind": "image",
+    "src": "/media/case-studies/end-of-term/solutions-5",
+    "width": 2778,
+    "height": 1620,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "End-of-term solution exploration, 5 of 5"
+  },
+  "case-studies/end-of-term/impact-illustration": {
+    "kind": "illustration",
+    "src": "/media/case-studies/end-of-term/impact-illustration",
+    "width": 2100,
+    "height": 2100,
+    "widths": [
+      520,
+      1040
+    ],
+    "alt": ""
+  },
+  "case-studies/end-of-term/reflection-illustration": {
+    "kind": "illustration",
+    "src": "/media/case-studies/end-of-term/reflection-illustration",
+    "width": 1996,
+    "height": 1996,
+    "widths": [
+      520,
+      1040
+    ],
+    "alt": ""
+  },
+  "case-studies/right-time-right-place/hero": {
+    "kind": "image",
+    "src": "/media/case-studies/right-time-right-place/hero",
+    "width": 2748,
+    "height": 1560,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "UFIL, the Unified Feature Intelligence Layer"
+  },
+  "case-studies/right-time-right-place/overview-illustration": {
+    "kind": "illustration",
+    "src": "/media/case-studies/right-time-right-place/overview-illustration",
+    "width": 1038,
+    "height": 1038,
+    "widths": [
+      520,
+      1038
+    ],
+    "alt": ""
+  },
+  "case-studies/right-time-right-place/problem-illustration": {
+    "kind": "illustration",
+    "src": "/media/case-studies/right-time-right-place/problem-illustration",
+    "width": 1310,
+    "height": 1310,
+    "widths": [
+      520,
+      1040
+    ],
+    "alt": ""
+  },
+  "case-studies/right-time-right-place/discovery-illustration": {
+    "kind": "illustration",
+    "src": "/media/case-studies/right-time-right-place/discovery-illustration",
+    "width": 996,
+    "height": 996,
+    "widths": [
+      520,
+      996
+    ],
+    "alt": ""
+  },
+  "case-studies/right-time-right-place/solution-illustration": {
+    "kind": "illustration",
+    "src": "/media/case-studies/right-time-right-place/solution-illustration",
+    "width": 899,
+    "height": 943,
+    "widths": [
+      520,
+      899
+    ],
+    "alt": ""
+  },
+  "case-studies/right-time-right-place/ec2-storage-gp2": {
+    "kind": "image",
+    "src": "/media/case-studies/right-time-right-place/ec2-storage-gp2",
+    "width": 2192,
+    "height": 856,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "EC2 launch wizard storage configuration with gp2 selected"
+  },
+  "case-studies/right-time-right-place/gp3-banner": {
+    "kind": "image",
+    "src": "/media/case-studies/right-time-right-place/gp3-banner",
+    "width": 1522,
+    "height": 936,
+    "widths": [
+      640,
+      1120,
+      1522
+    ],
+    "alt": "Inline gp3 cost savings banner in the configure storage container"
+  },
+  "case-studies/right-time-right-place/gp3-banner-detail": {
+    "kind": "image",
+    "src": "/media/case-studies/right-time-right-place/gp3-banner-detail",
+    "width": 2498,
+    "height": 626,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "gp3 recommendation banner detail"
+  },
+  "case-studies/right-time-right-place/impact-illustration": {
+    "kind": "illustration",
+    "src": "/media/case-studies/right-time-right-place/impact-illustration",
+    "width": 1043,
+    "height": 1158,
+    "widths": [
+      520,
+      1040
+    ],
+    "alt": ""
+  },
+  "case-studies/right-time-right-place/reflection-illustration": {
+    "kind": "illustration",
+    "src": "/media/case-studies/right-time-right-place/reflection-illustration",
+    "width": 796,
+    "height": 796,
+    "widths": [
+      520,
+      796
+    ],
+    "alt": ""
+  },
+  "case-studies/home-is-where-the-art-lives/overview": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/overview",
+    "width": 1024,
+    "height": 576,
+    "widths": [
+      640,
+      1024
+    ],
+    "alt": "Threshold"
+  },
+  "case-studies/home-is-where-the-art-lives/research-map": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/research-map",
+    "width": 1280,
+    "height": 722,
+    "widths": [
+      640,
+      1120,
+      1280
+    ],
+    "alt": "Map of house show activity across the U.S."
+  },
+  "case-studies/home-is-where-the-art-lives/research-social-posts": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/research-social-posts",
+    "width": 1920,
+    "height": 1076,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Social posts from fans and hosts"
+  },
+  "case-studies/home-is-where-the-art-lives/research-interviews": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/research-interviews",
+    "width": 2000,
+    "height": 1101,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Interviews with musicians, attendees, and hosts"
+  },
+  "case-studies/home-is-where-the-art-lives/research-survey": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/research-survey",
+    "width": 2000,
+    "height": 1108,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Survey"
+  },
+  "case-studies/home-is-where-the-art-lives/research-survey-results-1": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/research-survey-results-1",
+    "width": 2000,
+    "height": 1106,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Survey results, 1 of 3"
+  },
+  "case-studies/home-is-where-the-art-lives/research-survey-results-2": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/research-survey-results-2",
+    "width": 2000,
+    "height": 1120,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Survey results, 2 of 3"
+  },
+  "case-studies/home-is-where-the-art-lives/research-survey-results-3": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/research-survey-results-3",
+    "width": 5106,
+    "height": 2864,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Survey results, 3 of 3"
+  },
+  "case-studies/home-is-where-the-art-lives/research-competitive-matrix": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/research-competitive-matrix",
+    "width": 2000,
+    "height": 1123,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Competitive matrix"
+  },
+  "case-studies/home-is-where-the-art-lives/sprint-1": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/sprint-1",
+    "width": 2329,
+    "height": 999,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Five-day design sprint, 1 of 4"
+  },
+  "case-studies/home-is-where-the-art-lives/sprint-2": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/sprint-2",
+    "width": 2304,
+    "height": 988,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Five-day design sprint, 2 of 4"
+  },
+  "case-studies/home-is-where-the-art-lives/sprint-3": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/sprint-3",
+    "width": 2348,
+    "height": 1006,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Five-day design sprint, 3 of 4"
+  },
+  "case-studies/home-is-where-the-art-lives/sprint-4": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/sprint-4",
+    "width": 2309,
+    "height": 989,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Five-day design sprint, 4 of 4"
+  },
+  "case-studies/home-is-where-the-art-lives/design-lofi-mocks": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/design-lofi-mocks",
+    "width": 2000,
+    "height": 1123,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Lo-fi mocks"
+  },
+  "case-studies/home-is-where-the-art-lives/design-app-architecture": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/design-app-architecture",
+    "width": 2000,
+    "height": 1123,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "App architecture"
+  },
+  "case-studies/home-is-where-the-art-lives/design-system": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/design-system",
+    "width": 2000,
+    "height": 1125,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Tokenized design system"
+  },
+  "case-studies/home-is-where-the-art-lives/design-logo": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/design-logo",
+    "width": 2000,
+    "height": 1122,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Threshold logo mark"
+  },
+  "case-studies/home-is-where-the-art-lives/design-grouping-logic": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/design-grouping-logic",
+    "width": 2000,
+    "height": 1125,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Grouping logic"
+  },
+  "case-studies/home-is-where-the-art-lives/design-step-sequence": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/design-step-sequence",
+    "width": 2000,
+    "height": 1125,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Step sequence"
+  },
+  "case-studies/home-is-where-the-art-lives/design-illustrations": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/design-illustrations",
+    "width": 2000,
+    "height": 1125,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Illustrations"
+  },
+  "case-studies/home-is-where-the-art-lives/design-user-tests": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/design-user-tests",
+    "width": 2000,
+    "height": 1125,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "User tests"
+  },
+  "case-studies/home-is-where-the-art-lives/design-heat-map-tests": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/design-heat-map-tests",
+    "width": 2000,
+    "height": 1125,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Heat map tests"
+  },
+  "case-studies/home-is-where-the-art-lives/design-optimization": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/design-optimization",
+    "width": 2000,
+    "height": 1126,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Optimization"
+  },
+  "case-studies/home-is-where-the-art-lives/design-app-features": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/design-app-features",
+    "width": 2000,
+    "height": 1120,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "App features"
+  },
+  "case-studies/home-is-where-the-art-lives/design-phone-and-laptop": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/design-phone-and-laptop",
+    "width": 2000,
+    "height": 1119,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Threshold on phone and laptop"
+  },
+  "case-studies/home-is-where-the-art-lives/impact-first-show": {
+    "kind": "image",
+    "src": "/media/case-studies/home-is-where-the-art-lives/impact-first-show",
+    "width": 2586,
+    "height": 1450,
+    "widths": [
+      640,
+      1120,
+      1800
+    ],
+    "alt": "Threshold's first house show"
+  },
+  "og/home": {
+    "kind": "og",
+    "src": "/media/og/home.jpg",
+    "width": 1200,
+    "height": 630
+  },
+  "og/about": {
+    "kind": "og-contain",
+    "src": "/media/og/about.jpg",
+    "width": 1200,
+    "height": 630
+  },
+  "og/seeing-the-whole-picture": {
+    "kind": "og",
+    "src": "/media/og/seeing-the-whole-picture.jpg",
+    "width": 1200,
+    "height": 630
+  },
+  "og/end-of-term": {
+    "kind": "og",
+    "src": "/media/og/end-of-term.jpg",
+    "width": 1200,
+    "height": 630
+  },
+  "og/right-time-right-place": {
+    "kind": "og",
+    "src": "/media/og/right-time-right-place.jpg",
+    "width": 1200,
+    "height": 630
+  },
+  "og/home-is-where-the-art-lives": {
+    "kind": "og",
+    "src": "/media/og/home-is-where-the-art-lives.jpg",
+    "width": 1200,
+    "height": 630
+  },
+  "favicon/light": {
+    "kind": "favicon",
+    "src": "/media/favicon/light.png"
+  },
+  "favicon/dark": {
+    "kind": "favicon",
+    "src": "/media/favicon/dark.png"
+  },
+  "favicon/apple-touch-icon": {
+    "kind": "favicon",
+    "src": "/media/favicon/apple-touch-icon.png"
+  }
+}
