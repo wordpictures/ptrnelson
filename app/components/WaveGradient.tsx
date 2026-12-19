@@ -12,6 +12,8 @@ import styles from "./WaveGradient.module.css";
  */
 export type WaveSettings = {
   colors: [string, string, string, string];
+  /** Page background the left edge fades into. */
+  background: string;
   seed: number;
   speed: number;
   freqX: number;
@@ -24,6 +26,7 @@ export type WaveSettings = {
 
 export const ABOUT_WAVE: WaveSettings = {
   colors: ["#FCFCFC", "#E0E0E0", "#E0E0E0", "#BDBDBD"],
+  background: "#FCFCFC",
   seed: 34,
   speed: 0.33,
   freqX: 1,
@@ -43,7 +46,7 @@ const FRAG = `
 precision highp float;
 uniform vec2 uRes;
 uniform float uTime;
-uniform vec3 uC0, uC1, uC2, uC3;
+uniform vec3 uC0, uC1, uC2, uC3, uBg;
 uniform float uSeed, uFx, uFy, uAngle, uAmp, uSoft, uBlend;
 
 float height(vec2 p) {
@@ -75,14 +78,16 @@ void main() {
   float h = height(p);
   float hx = (height(p + vec2(e, 0.0)) - h) / e;
   float hy = (height(p + vec2(0.0, e)) - h) / e;
-  vec3 n = normalize(vec3(-hx * 0.6, -hy * 0.6, 1.0));
+  vec3 n = normalize(vec3(-hx * 1.6, -hy * 1.6, 1.0));
   vec3 L = normalize(vec3(-0.4, -0.6, 0.7));
   float diff = clamp(dot(n, L), 0.0, 1.0);
   float spec = pow(clamp(dot(reflect(-L, n), vec3(0.0, 0.0, 1.0)), 0.0, 1.0), 24.0);
   float v = 0.5 + 0.5 * h;
-  vec3 base = ramp(pow(1.0 - v, 3.5));
-  float shade = 0.9 + 0.14 * diff;
-  vec3 col = clamp(mix(base, base * shade + spec * 0.08, uBlend), 0.0, 1.0);
+  vec3 base = ramp(pow(1.0 - v, 12.0));
+  float shade = 0.95 + 0.08 * diff;
+  vec3 col = clamp(mix(base, base * shade + spec * 0.2, uBlend), 0.0, 1.0);
+  // Fade into the page colour on the left, as the Framer version does.
+  col = mix(uBg, col, smoothstep(0.05, 0.55, gl_FragCoord.x / uRes.x));
   gl_FragColor = vec4(col, 1.0);
 }
 `;
@@ -146,6 +151,7 @@ export function WaveGradient({ settings = ABOUT_WAVE, className, fallback }: Pro
     gl.uniform3fv(u("uC1"), c1);
     gl.uniform3fv(u("uC2"), c2);
     gl.uniform3fv(u("uC3"), c3);
+    gl.uniform3fv(u("uBg"), hexToRgb(settings.background));
     gl.uniform1f(u("uSeed"), settings.seed);
     gl.uniform1f(u("uFx"), settings.freqX);
     gl.uniform1f(u("uFy"), settings.freqY);
